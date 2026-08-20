@@ -1,7 +1,5 @@
-# 🦀 Rust Roadmap for an AI Engineer (coming from Python)
+# 🦀 Rust Roadmap for an AI Engineer 
 
-> Track progress by checking boxes (`- [x]`) and committing to this repo as you go.
-> Estimated total time: **10–14 weeks** at ~1–2 hrs/day. Adjust freely.
 
 ---
 
